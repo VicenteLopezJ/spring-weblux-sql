@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ms-spring-webflux-neon
+  r2dbc:
+    url: r2dbc:postgresql://ep-green-night-amu81vmn-pooler.c-5.us-east-1.aws.neon.tech/junior_vicente_43?sslmode=require
+    username: neondb_owner
+    password: npg_zKyJSk0LTRM5
+  sql:
+    init:
+      mode: always
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
